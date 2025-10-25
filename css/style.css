@@ -566,41 +566,115 @@ nav ul li a {
   font-size: 0.9rem;
 }
 
+
+
+
+
+
+
 /* ==================================================
-   ✉️ CONTACT
+   ✉️ CONTACTEZ-NOUS
 ================================================== */
+
 .contact {
   padding: 100px 0;
   background-color: var(--gray-color);
 }
 
+
 .contact-wrapper {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center; /* centre verticalement */
   justify-content: space-between;
-  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
 }
 
 .contact-info {
   flex: 1;
-  min-width: 300px;
+  min-width: 280px;
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centre verticalement le contenu dans la colonne */
 }
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-align: center; /* centré */
+  color: #333;
+}
+
 
 .contact-item {
   display: flex;
-  align-items: flex-start;
-  gap: 15px;
-  margin-bottom: 30px;
+  align-items: center;
+  margin-bottom: 20px;
 }
 
 .contact-item i {
-  font-size: 1.5rem;
-  color: var(--primary-color);
+  font-size: 24px;
+  color: #2ecc71;
+  margin-right: 15px;
 }
 
 .contact-item h3 {
-  margin-bottom: 5px;
+  margin: 0;
+  font-size: 1.1rem;
 }
+
+.contact-item p {
+  margin: 5px 0 0;
+}
+
+.contact-map {
+  flex: 2;
+  min-width: 400px;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+  border-radius: 8px;
+}
+
+
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333; /* couleur par défaut du texte */
+  transition: color 0.3s ease;
+}
+
+.contact-link i {
+  font-size: 24px;
+  color: #2ecc71; /* icône verte */
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #2ecc71; /* texte devient vert au survol */
+  text-decoration: none;
+}
+
+.contact-link:hover i {
+  color: #2ecc71; /* tu peux laisser cette ligne si tu veux que l’icône garde ou reprenne le vert */
+}
+
+
+
+
+/* ================MAP================================== */
+
+
 
 /* Carte (Map) */
 .contact-map {
@@ -615,6 +689,9 @@ nav ul li a {
   border-radius: var(--border-radius);
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
+
+
+
 
 /* Responsive */
 @media (max-width: 768px) {
