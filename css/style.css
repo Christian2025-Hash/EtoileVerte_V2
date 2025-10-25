@@ -670,11 +670,7 @@ nav ul li a {
 }
 
 
-
-
 /* ================MAP================================== */
-
-
 
 /* Carte (Map) */
 .contact-map {
@@ -689,9 +685,6 @@ nav ul li a {
   border-radius: var(--border-radius);
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
-
-
-
 
 /* Responsive */
 @media (max-width: 768px) {
