@@ -1,0 +1,175 @@
+/* ==================================================
+  *  Style global pour body et layout
+================================================== */
+body {
+  display: block;
+  flex-direction: column; /* empile header / main / footer */
+  min-height: 100vh;      /* prend toute la hauteur de la fenêtre */
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('../images/vito-4.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Conteneur principal pour le contenu de la page */
+#main-contact {
+  flex: 1;
+  display: flex;
+  justify-content: center;  /* centre horizontalement */
+  align-items: flex-start;  /* aligne en haut du conteneur */
+  padding-top: 150px;       /* ajuste ici pour descendre le formulaire */
+  padding-bottom: 40px;
+  box-sizing: border-box;
+}
+
+/* ==================================================
+  *  Contact Form
+================================================== */
+.contact-form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 550px;
+  box-sizing: border-box;
+  margin-top: 0; /* plus besoin de cette marge */
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 24px;
+}
+
+.contact-form {
+  margin-top: 100px; /* descend le formulaire sans toucher au reste */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  margin-bottom: 4px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #1e90ff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(30,144,255,0.3);
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #1e90ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #28a745;
+}
+
+
+
+/* taitement des champs date et heurs */
+
+/* Groupe date + heure sur la même ligne */
+.datetime-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.datetime-fields {
+  display: flex;
+  gap: 10px; /* espace entre date et heure */
+}
+
+.datetime-fields input {
+  flex: 1; /* chaque champ prend la moitié de la ligne */
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.datetime-fields input:focus {
+  border-color: #1e90ff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(30,144,255,0.3);
+}
+
+
+
+
+
+
+/* ==================================================
+  *  Traitement lien etoile *
+================================================== */
+
+.etoile-lien-contact {
+  text-decoration: none;           /* pas de soulignement */
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Au survol : texte vert, toujours sans soulignement */
+.etoile-lien-contact:hover {
+  color: #32CD32;                  /* texte devient vert au survol */
+  text-decoration: none;           /* empêche le soulignement */
+}
+
+/* Les étoiles elles-mêmes (vertes en permanence) */
+.etoile-verte-contact {
+  color: #32CD32;
+  font-size: 24px;
+  display: inline-block;           /* permet le zoom fluide */
+  transition: transform 0.3s ease; /* transition lissée */
+}
+
+/* Zoom des étoiles au survol du lien parent */
+.etoile-lien-contact:hover .etoile-verte-contact {
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,104 @@
+
+
+/*------- partie definie dans footer.css -------------*/
+
+/* Conteneur global du footer injecté */
+#footer {
+  width: 100%;
+  display: block;
+  background-color: rgba(0,0,0,0.8);
+  color: white;
+  padding: 30px 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenu interne */
+#footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Logo */
+#footer .footer-logo h3 {
+  font-size: 22px;
+  margin: 0 0 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+ 
+
+#footer-logo .etoile-verte {
+  color: #32CD32; /* Couleur du texte */
+  text-decoration: none;       /* Enlève le soulignement */
+  font-weight: bold;
+  transition: color 0.3s ease; /* Animation fluide */
+  cursor: pointer;             /* Curseur de clic */
+}
+
+#footer-logo .etoile-verte:hover {
+  color: #2e8b57;              /* Couleur différente au survol */
+  text-decoration: none;       /* Toujours sans soulignement */
+}
+
+
+
+
+
+
+
+
+/* Liens rapides */
+#footer .footer-links-columns {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+#footer .footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#footer .footer-links ul li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+#footer .footer-links ul li a:hover {
+  color: #32CD32;
+}
+
+/* Réseaux sociaux */
+#footer .footer-social a {
+  color: white;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+#footer .footer-social a:hover {
+  color: #32CD32;
+}
+
+/* Footer bottom */
+#footer .footer-bottom {
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #footer .footer-links-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

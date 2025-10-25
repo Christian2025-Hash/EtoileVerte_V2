@@ -1,0 +1,99 @@
+
+
+/* prtie definie dans header.css */
+
+/* Encapsulation sur le conteneur injecté */
+#header {
+  width: 100%;
+  display: block;
+  background-color: rgba(0,0,0,0.8);
+  color: white;
+  box-sizing: border-box;
+}
+
+/* Container interne */
+#header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Logo et téléphone */
+#header .logo h1 {
+  font-size: 24px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+#header .logo .etoile-verte {
+  color: #32CD32;
+  text-decoration: none;
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+
+/* Numéro de téléphone */
+#header .phone-number a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease; /* effet fluide */
+}
+
+#header .phone-number a:hover {
+  color: #00cc44; /* vert vif au survol, à personnaliser */
+}
+
+
+
+/* Menu */
+#header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+#header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#header nav ul li a:hover {
+  color: #32CD32;
+}
+
+/* Bouton menu responsive */
+#header .menu-toggle {
+  display: none;
+  cursor: pointer;
+  font-size: 24px;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #header nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    margin-top: 10px;
+  }
+  
+  #header nav.active {
+    display: flex;
+  }
+  
+  #header .menu-toggle {
+    display: block;
+  }
+}
+
