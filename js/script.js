@@ -1,10 +1,10 @@
 // === Gestion du changement d'arrière-plan (background images) ===
 
 const images = [
-  '../images/taxi-preview.jpg',
-  '../images/vito-1.jpg',
-  '../images/vito-2.jpg',
-  '../images/vito-3.jpg'
+  'images/taxi-preview.jpg',
+  'images/vito-1.jpg',
+  'images/vito-2.jpg',
+  'images/vito-3.jpg'
 ];
 
 // Sélection des deux calques d'arrière-plan pour le crossfade
